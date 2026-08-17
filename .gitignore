@@ -1,0 +1,8 @@
+Thumbs.db
+Desktop.ini
+*.bak
+.DS_Store
+*.dll
+*.exe
+*.pk3
+*.pak
